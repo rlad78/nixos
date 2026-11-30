@@ -5,6 +5,10 @@ in
 {
   arf = {
     cli.theme = "kolo";
+    remoteBuilds = {
+      localCores = 6;
+      localMaxJobs = 2;
+    };
   };
 
   imports = [

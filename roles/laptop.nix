@@ -35,11 +35,7 @@ in
         "systemd"
         "z"
       ];
-      remoteBuilds = {
-        builders = [ "snootflix" ];
-        localCores = 6;
-        localMaxJobs = 3;
-      };
+      remoteBuilds.builders = [ "snootflix" "nixarf" ];
     };
 
     # add udev rules for 8bitdo web updater
