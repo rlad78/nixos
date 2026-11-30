@@ -8,6 +8,7 @@
     unzip
     udftools
     zellij
+    glow
   ];
 
   users.users.richard.extraGroups = [ "dialout" ];
