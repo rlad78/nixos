@@ -37,6 +37,8 @@ in
       zoxide
       fzf
       nnn
+      age
+      sops
     ];
 
     programs.fzf = {
