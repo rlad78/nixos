@@ -12,7 +12,7 @@ in
       ];
     };
     remoteBuilds = {
-      builders = [ "snootflix" ];
+      builders = [ "snootflix" "nixarf" ];
       localCores = 1;
       localMaxJobs = 1;
     };
