@@ -27,7 +27,7 @@ in
   config = {
     services.searx = {
       enable = true;
-      redisCreateLocally = true;
+      # redisCreateLocally = true;
       settings = {
         server = {
           bind_address = cfg.bind-address;
@@ -49,6 +49,8 @@ in
       after = [ "tailscaled.service" ];
     };
 
-    networking.firewall.allowedTCPPorts = lib.mkIf (cfg.openFirewall || cfg.waitForTailscale) [ cfg.port ];
+    networking.firewall.allowedTCPPorts = lib.mkIf (cfg.openFirewall || cfg.waitForTailscale) [
+      cfg.port
+    ];
   };
 }
