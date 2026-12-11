@@ -109,7 +109,7 @@ in
         ];
       };
       romm = {
-        image = "docker.io/rommapp/romm:5.4.1";
+        image = "docker.io/rommapp/romm:5.5.2";
         user = "${toString cfg.uid}:${toString config.users.groups.storage.gid}";
         dependsOn = [ "romm-db" ];
         networks = [ "romm" ];
