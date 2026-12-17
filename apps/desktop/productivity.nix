@@ -4,4 +4,8 @@
     onlyoffice-desktopeditors
     obsidian
   ];
+
+  services.flatpak.packages = [
+    "tech.dongdongbh.mindwtr"
+  ];
 }
