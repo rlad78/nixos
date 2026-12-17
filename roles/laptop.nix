@@ -43,6 +43,12 @@ in
       SUBSYSTEM=="hidraw", ATTRS{idVendor}=="2dc8", MODE="0666", GROUP="users", TAG+="uaccess"
     '';
 
+    # configure sleep-then-hibernate rules
+    systemd.sleep.settings.Sleep = {
+      HibernateDelaySec = "4h";
+      HibernateOnACPower = "no";
+    };
+
     boot.kernelPackages = pkgs.linuxKernel.packages.linux_zen;
     networking.networkmanager.enable = true;
 
