@@ -49,6 +49,24 @@ in
       HibernateOnACPower = "no";
     };
 
+    services.kmscon = {
+      enable = true;
+      useXkbConfig = true;
+      config = {
+        font-name = "JetBrainsMono Nerd Font Mono";
+        font-size = 22;
+      };
+    };
+
+    services.bootvine = {
+      enable = true;
+      settings = {
+        timing = {
+          keep-final-frame-for = "1200ms";
+        };
+      };
+    };
+
     boot.kernelPackages = pkgs.linuxKernel.packages.linux_zen;
     networking.networkmanager.enable = true;
 

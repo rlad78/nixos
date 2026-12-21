@@ -13,6 +13,10 @@
       url = "github:rcambrj/unifi-os-server";
     };
     mcp-nixos.url = "github:utensils/mcp-nixos/v3.1.0";
+    bootvine = {
+      url = "git+https://codeberg.org/wvhulle/bootvine";
+      inputs.nixpkgs.follows = "nixpkgs-unstable";
+    };
   };
 
   outputs =
@@ -24,6 +28,7 @@
       psonewserv,
       unifi-os-server,
       mcp-nixos,
+      bootvine,
       ...
     }:
     let
@@ -80,6 +85,7 @@
             ./hosts/nixpad
             nixos-hardware.nixosModules.lenovo-thinkpad-l13
             nix-flatpak.nixosModules.nix-flatpak
+            bootvine.nixosModules.default
           ];
         };
 
