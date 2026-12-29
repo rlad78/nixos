@@ -87,10 +87,8 @@ in
     8123 # hass webapp
     1883 # mqtt http
     1884 # mqtt http backup
-    8099 # z2m frontend
     51827 # apple homekit
     5353 # apple homekit mdns
-    4040 # ws4kp
   ];
 
   networking.firewall.allowedUDPPorts = [
