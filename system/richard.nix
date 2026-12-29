@@ -24,6 +24,7 @@
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIKc2jzGXOAiQxBeec8qe8cqemg5O1/uCC/OWEDFJFvax richard@silverblue-go"
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAILrWTZFlFH6WAIzX0JWnCGyAnj8m5plOi5TdbhPVsDTF"
       "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIC66B4ipqAhVW/cbv+g2sNwupJFTWVqgVxRH3QPNVhB7 richard@snootai"
+      "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEFUp3sZJ0BfsmZVpxEA4lORVf8Nv6UqaDkiF3UM86F8 richard@snoothome"
     ];
   };
 
