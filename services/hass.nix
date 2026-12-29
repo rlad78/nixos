@@ -61,7 +61,7 @@ in
     settings = {
       homeassistant.enabled = true;
       serial = {
-        adapter = "ezsp";
+        adapter = "ember";
         port = "/dev/serial/by-id/usb-ITEAD_SONOFF_Zigbee_3.0_USB_Dongle_Plus_V2_20220718182110-if00";
       };
       mqtt = {
